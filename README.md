@@ -1,2 +1,2 @@
 # Kelmick_Capital
-Trading strats for proediction markets
+Trading strats for prediction markets
